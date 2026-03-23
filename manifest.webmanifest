@@ -1,0 +1,77 @@
+{
+  "name": "Jeesi Toolkit",
+  "short_name": "Toolkit",
+  "id": "./index.html",
+  "lang": "fi",
+  "start_url": "./index.html#dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui", "browser"],
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "description": "Kevyt operatiivinen tyokalu asiakasputkeen, kalenteriin, tarjouksiin ja viikkoseurantaan.",
+  "categories": ["productivity", "business"],
+  "prefer_related_applications": false,
+  "shortcuts": [
+    {
+      "name": "Dashboard",
+      "short_name": "Dashboard",
+      "description": "Avaa komentokeskus ja taman paivan fokus.",
+      "url": "./index.html#dashboard",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Asiakasputki",
+      "short_name": "Putki",
+      "description": "Avaa aktiiviset liidit ja tarjoukset.",
+      "url": "./index.html#putki",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Viikkokatsaus",
+      "short_name": "Viikko",
+      "description": "Kirjaa viikon tulot, liikkeet ja opit.",
+      "url": "./index.html#viikkokatsaus",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
